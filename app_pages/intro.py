@@ -34,7 +34,7 @@ st.divider()
 # 첫 번째 영상
 # =====================================
 
-st.header("01. Refresh Time! 🌱")
+st.header("01. Warm-Up! 🌱")
 
 st.caption("Warm-up Video · 약 10초")
 
@@ -49,7 +49,7 @@ if REFRESH_VIDEO_URL.strip():
 
 else:
 
-    st.info("리프레쉬 영상이 준비 중입니다.")
+    st.info(" Warm-Up 영상이 준비 중입니다.")
 
 st.divider()
 
@@ -58,19 +58,10 @@ st.divider()
 # 두 번째 영상
 # =====================================
 
-st.header("02. Hello Around the World 🌍")
+st.header("02. Overview 🌍")
 
-st.caption("Introduction Video · 약 3~5분")
+st.caption("Overview Video · 약 3~5분")
 
-st.write(
-    "세계 여러 나라의 친구들은 "
-    "어떻게 인사를 나눌까요?"
-)
-
-st.write(
-    "영상을 보면서 다양한 나라의 "
-    "인사 문화를 만나 보세요!"
-)
 
 if INTRO_VIDEO_URL.strip():
 
@@ -78,7 +69,7 @@ if INTRO_VIDEO_URL.strip():
 
 else:
 
-    st.info("도입 영상이 준비 중입니다.")
+    st.info("Overview 영상이 준비 중입니다.")
 
 st.divider()
 
