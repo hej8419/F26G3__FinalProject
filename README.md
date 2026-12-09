@@ -273,7 +273,8 @@ Based on classroom feedback, we would continue to improve the accessibility, rel
 
 - AI tools used: Claude, ChatGPT, Google Flow
 - Conversation share link(s): [https://chatgpt.com/share/6b18cc28-aa74-83ee-aa56-1231ab641fd5?ogimg=plain][https://claude.ai/share/552da0b9-9c09-4701-b634-b6b0b14d2b2e]
-- Conversation log PDF(s): [ChatGPT 대화 PDF](./디리%20final%20제출용.pdf)[Claude 대화 PDF](./Claude-dayunLee54.pdf)
+- Conversation log PDF(s): [ChatGPT 대화 PDF]([file:///C:/Users/eunja/OneDrive/%EB%B0%94%ED%83%95%20%ED%99%94%EB%A9%B4/%EB%94%94%EB%A6%AC%20final%20%EC%A0%9C%EC%B6%9C%EC%9A%A9.pdf])
+- [Claude 대화 PDF]([file:///Users/dayoonlee/Downloads/Claude-dayunLee54.pdf] )
 
 ## 10. Final Project Checklist
 
