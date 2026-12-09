@@ -13,7 +13,7 @@
 | Learning Focus 1 | Reading |
 | Learning Focus 2 | Grammar |
 | Streamlit website | [Hello, World!](https://finalappdraft4-db5itf2gfhrxhagmf8iyl5.streamlit.app/) |
-| Video tour | [Insert video link] |
+| Video tour | [https://youtu.be/8MRFtUNTA2E] |
 
 ## 2. Lesson Overview
 
