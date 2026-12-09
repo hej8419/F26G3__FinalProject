@@ -12,7 +12,7 @@
 | Lesson duration | 45 minutes |
 | Learning Focus 1 | Reading |
 | Learning Focus 2 | Grammar |
-| Streamlit website | [Hello, World!](https://finalappdraft4-db5itf2gfhrxhagmf8iyl5.streamlit.app/) |
+| Streamlit website | [Hello, World!](https://hell0world.streamlit.app/) |
 | Video tour | [https://youtu.be/8MRFtUNTA2E] |
 
 ## 2. Lesson Overview
@@ -88,7 +88,7 @@ Evidence-based feedback and opportunities to revisit relevant scenes encourage s
 
 **Digital Resources**
 
-- [Hello, World! Streamlit website](https://finalappdraft4-db5itf2gfhrxhagmf8iyl5.streamlit.app/)
+- [Hello, World! Streamlit website](https://hell0world.streamlit.app/)
 - Vocabulary Learning: Interactive flashcards, contextualized example sentences, listening functions, and personalized vocabulary management.
 - Vocabulary Quiz: English-to-Korean, Korean-to-English, and spelling activities with contextual hints.
 - Reading: Level-specific reading passages, vocabulary support, listening functions, grammar highlighting, and Korean translations on demand.
@@ -145,7 +145,7 @@ When students answer incorrectly, an English example sentence from the passage i
 
 **Digital Resources**
 
-- [Hello, World! Streamlit website](https://finalappdraft4-db5itf2gfhrxhagmf8iyl5.streamlit.app/)
+- [Hello, World! Streamlit website](https://hell0world.streamlit.app/)
 - Grammar Learning: Target grammar identification, grammatical rule tables, and example sentences from the reading passage.
 - Grammar Quiz: Interactive grammar exercises, contextual hints, opportunities for self-correction, and explanatory feedback.
 - Learning Reports: Individual and class-level learning records that support formative assessment.
@@ -273,7 +273,7 @@ Based on classroom feedback, we would continue to improve the accessibility, rel
 
 - AI tools used: Claude, ChatGPT, Google Flow
 - Conversation share link(s): [https://chatgpt.com/share/6b18cc28-aa74-83ee-aa56-1231ab641fd5?ogimg=plain]
-- Conversation log PDF(s): []
+- Conversation log PDF(s): [file:///C:/Users/eunja/OneDrive/%EB%B0%94%ED%83%95%20%ED%99%94%EB%A9%B4/%EB%94%94%EB%A6%AC%20final%20%EC%A0%9C%EC%B6%9C%EC%9A%A9.pdf]
 
 ## 10. Final Project Checklist
 
