@@ -40,7 +40,7 @@ The lesson consists of four stages: vocabulary activities, reading activities, g
 | Stage | Time | Teacher Activities | Learner Activities | Digital Resources |
 |---|---:|---|---|---|
 | Introduction | 5 min | Introduce key vocabulary from the reading passage, present contextualized examples, and guide students in practicing pronunciation. | Study key vocabulary using flashcards, listen to pronunciation, read example sentences, and complete a short vocabulary quiz. | Vocabulary Learning, Vocabulary Quiz |
-| Learning Activity 1 | 15 min | Introduce key vocabulary, guide students through the reading passage, and encourage them to identify important information and textual evidence. | Study key vocabulary, read the passage scene by scene, and complete reading comprehension activities. | Vocabulary Learning, Vocabulary Quiz, Reading, Reading Quiz |
+| Learning Activity 1 | 15 min | Guide students through the reading passage, and encourage them to identify important information and textual evidence. | Read the passage scene by scene, and complete reading comprehension activities. | Reading, Reading Quiz |
 | Learning Activity 2 | 15 min | Guide students in noticing target grammatical structures, explain grammatical rules, and provide guided practice. | Identify grammatical structures in the passage, study rules and examples, and complete grammar quizzes. | Grammar Learning, Grammar Quiz |
 | Review and Assessment | 10 min | Review key learning points, monitor students' learning progress, and provide formative feedback. | Review incorrect answers, check individual learning progress, and reinforce vocabulary through interactive games. | Learning Reports, My Vocabulary, Vocabulary Games |
 | **Total** | **45 min** | | | |
