@@ -272,7 +272,7 @@ Based on classroom feedback, we would continue to improve the accessibility, rel
 ### Generative AI
 
 - AI tools used: Claude, ChatGPT, Google Flow
-- Conversation share link(s): [Insert link(s)]
+- Conversation share link(s): [https://chatgpt.com/share/6b18cc28-aa74-83ee-aa56-1231ab641fd5?ogimg=plain]
 - Conversation log PDF(s): [Filename(s) or link(s)]
 
 ## 10. Final Project Checklist
