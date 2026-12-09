@@ -198,7 +198,7 @@ The website also provides vocabulary games, personalized learning records, class
 ## 6. Video Tour
 
 - **Video title:** Hello, World! – A Guided Tour of Our English Learning Website
-- **Duration:** 3–5 minutes
+- **Duration:** 5 minutes
 - **Language:** English
 - **Video link:** [https://youtu.be/8MRFtUNTA2E]
 
