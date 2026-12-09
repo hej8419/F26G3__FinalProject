@@ -258,7 +258,7 @@ Based on classroom feedback, we would continue to improve the accessibility, rel
 
 ### Learning Materials and References
 
-- Selected English textbook, Lesson 3: Hello Around the World. [Insert textbook title, authors, publisher, and publication year]
+- Selected English textbook, Lesson 3: Hello Around the World. 
 - Lesson 3 reading passages adapted for elementary, middle, and high school students.
 - Level-specific vocabulary lists and contextualized example sentences developed for this project.
 - Korean translations, reading comprehension questions, grammatical explanations, and grammar practice activities developed for this project.
