@@ -271,7 +271,7 @@ Based on classroom feedback, we would continue to improve the accessibility, rel
 
 ### Generative AI
 
-- AI tools used: Claude, ChatGPT, Google Flow [Add other AI tools if used]
+- AI tools used: Claude, ChatGPT, Google Flow
 - Conversation share link(s): [Insert link(s)]
 - Conversation log PDF(s): [Filename(s) or link(s)]
 
