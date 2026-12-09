@@ -35,7 +35,7 @@ By the end of the lesson, students will be able to:
 
 ## 3. Lesson Plan
 
-The lesson consists of four stages: introduction, reading activities, grammar activities, and review and assessment. Although the website allows students to access learning activities in any order, the following sequence is recommended for classroom instruction.
+The lesson consists of four stages: vocabulary activities, reading activities, grammar activities, and review and assessment. Although the website allows students to access learning activities in any order, the following sequence is recommended for classroom instruction.
 
 | Stage | Time | Teacher Activities | Learner Activities | Digital Resources |
 |---|---:|---|---|---|
