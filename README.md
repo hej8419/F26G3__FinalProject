@@ -200,7 +200,7 @@ The website also provides vocabulary games, personalized learning records, class
 - **Video title:** Hello, World! – A Guided Tour of Our English Learning Website
 - **Duration:** 3–5 minutes
 - **Language:** English
-- **Video link:** [Insert link]
+- **Video link:** [https://youtu.be/8MRFtUNTA2E]
 
 The video tour introduces the educational objectives, website structure, and major functions of Hello, World!
 
@@ -271,7 +271,7 @@ Based on classroom feedback, we would continue to improve the accessibility, rel
 
 ### Generative AI
 
-- AI tools used: ChatGPT, Google Flow [Add other AI tools if used]
+- AI tools used: Claude, ChatGPT, Google Flow [Add other AI tools if used]
 - Conversation share link(s): [Insert link(s)]
 - Conversation log PDF(s): [Filename(s) or link(s)]
 
